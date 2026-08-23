@@ -1,0 +1,49 @@
+{
+  "name": "agentspec",
+  "version": "0.1.0",
+  "description": "A CLI-first compiler that turns developer intent into scoped, verified AI-agent instructions grounded in repository intelligence.",
+  "type": "module",
+  "bin": {
+    "agentspec": "./bin/agentspec.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "bin"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx src/cli/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "agent",
+    "repo-intelligence",
+    "code-analysis",
+    "ast",
+    "context"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^13.1.0",
+    "fast-glob": "^3.3.3",
+    "ignore": "^7.0.3",
+    "ora": "^8.2.0",
+    "picocolors": "^1.1.1",
+    "simple-git": "^3.27.0",
+    "typescript": "^5.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.3",
+    "vitest": "^3.0.8"
+  }
+}
